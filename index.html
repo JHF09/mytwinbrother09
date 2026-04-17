@@ -1,0 +1,2063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Twin Brother - Webnovel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Garamond', serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e0e0e0;
+            line-height: 1.8;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(20, 20, 30, 0.95);
+            padding: 60px 50px;
+            border-radius: 10px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            border-bottom: 3px solid rgba(255, 182, 93, 0.6);
+            padding-bottom: 30px;
+        }
+
+        .title {
+            font-size: 3em;
+            font-weight: bold;
+            color: #ffb65d;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: #a8a8b8;
+            font-style: italic;
+        }
+
+        .chapter {
+            margin: 60px 0;
+            scroll-margin-top: 100px;
+        }
+
+        .chapter-title {
+            font-size: 2.2em;
+            color: #ffb65d;
+            margin: 40px 0 30px 0;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .chapter-title::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #ffb65d, transparent);
+        }
+
+        .chapter-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #ffb65d, transparent);
+        }
+
+        .narrative {
+            color: #d0d0e0;
+            margin: 25px 0;
+            font-size: 1.05em;
+            text-align: justify;
+            line-height: 1.9;
+        }
+
+        .dialogue-section {
+            margin: 30px 20px;
+            padding: 20px;
+            background: rgba(255, 182, 93, 0.05);
+            border-left: 4px solid #ffb65d;
+            border-radius: 5px;
+        }
+
+        .dialogue {
+            margin: 12px 0;
+            padding: 8px 0;
+        }
+
+        .speaker {
+            color: #ffb65d;
+            font-weight: bold;
+            margin-right: 8px;
+            font-size: 1.02em;
+        }
+
+        .dialogue-text {
+            color: #e0e0e0;
+            display: inline;
+        }
+
+        .narration {
+            font-style: italic;
+            color: #b0b0c0;
+            margin: 20px 0;
+        }
+
+        .scene-break {
+            text-align: center;
+            margin: 40px 0;
+            font-size: 1.5em;
+            color: #ffb65d;
+            opacity: 0.7;
+        }
+
+        .thought {
+            color: #a8d8ff;
+            font-style: italic;
+            margin-left: 20px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        .toc {
+            background: rgba(255, 182, 93, 0.1);
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            border: 1px solid rgba(255, 182, 93, 0.3);
+        }
+
+        .toc-title {
+            color: #ffb65d;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .toc-list {
+            list-style: none;
+        }
+
+        .toc-list li {
+            margin: 8px 0;
+            padding-left: 20px;
+        }
+
+        .toc-list a {
+            color: #b0d8ff;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .toc-list a:hover {
+            color: #ffb65d;
+        }
+
+        .toc-list a::before {
+            content: '▸ ';
+            color: #ffb65d;
+            margin-right: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 25px;
+            }
+
+            .title {
+                font-size: 2em;
+            }
+
+            .chapter-title {
+                font-size: 1.6em;
+            }
+
+            .narrative {
+                font-size: 0.95em;
+            }
+        }
+
+        /* Scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: rgba(255, 182, 93, 0.1);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #ffb65d;
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ffc477;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title">My Twin Brother</h1>
+            <p class="subtitle">A Journey of Brotherhood, Redemption, and Love</p>
+        </div>
+
+        <div class="toc">
+            <div class="toc-title">Table of Contents</div>
+            <ul class="toc-list">
+                <li><a href="#ch1">Chapter 1: First Day at the Same School</a></li>
+                <li><a href="#ch2">Chapter 2: People With Him and Without Him</a></li>
+                <li><a href="#ch3">Chapter 3: Turning Evil Into Good</a></li>
+                <li><a href="#ch4">Chapter 4: New Love</a></li>
+                <li><a href="#ch5">Chapter 5: Missing</a></li>
+            </ul>
+        </div>
+
+        <!-- CHAPTER 1 -->
+        <div class="chapter" id="ch1">
+            <h2 class="chapter-title">Chapter 1: First Day at the Same School</h2>
+
+            <div class="narrative">
+Boruto is a high school boy who is always bullied by his classmates. He is good at studies, but they don't support him. He lives in constant fear of his classmates. One day, he is bullied extensively. He cries alone at home and calls his older brother Naruto, who is his identical twin. Though Naruto is only a minute older, he's quite different from Boruto. He can be easily recognized by the birthmark on his chest, along with the many scars covering his body from his abusive father. Naruto lives alone and works hard to raise money for his sick mother and younger brother Boruto.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">So what is my cute little brother doing?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Big brother, don't say such things. I'm not that young anymore.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">How could I forget that you're only one minute younger than me? But I bet your soul was created a thousand years after mine.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Big brother...</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Okay, okay. So why did you call me?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">I don't know, but every time I talk to you, life feels amazing.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Did something happen?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Not particularly.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Come on, you can trust your big brother, can't you?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Well, how long are you planning to stay away?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I don't know. It might be a year or longer.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Still, that's a long time. I see.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">It seems you need my help. I'll talk to my boss about transferring as soon as possible.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">How did you manage to find a job at your age?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">It just happened to come along.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">You're lucky.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">If you were me, you wouldn't say that.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Actually, I'm in the same situation.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">How so?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">We're twins. We were given the same resources since birth. You decided to use yours properly, but I... I didn't.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">You couldn't use your resources?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Yes. That's what I wanted to say. Apparently, I can't speak fast or find words quickly. I almost feel like we're from completely different worlds. You're my idol, and I'm your fan.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Want to switch?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">If it were possible, I'd definitely do it.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Then don't you need my permission?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">You're my big brother. I trust you with my life. So why can't I trust you with my dreams?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Well, well. Anything you wish, my lord.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+They close the call. Boruto doesn't want to go to school the next day. He stays at home and studies. But to his surprise Naruto has returned home. He keeps his stuff at home and tells goodbye to his mother. He goes to the same school where Boruto attends. There a guy is constantly annoying a girl, asking her to go out by force. Naruto just ignores it and goes into the school. He looks at his school locker. "Naruto" is clearly written on it. He had already talked with the principal for admission. One of Boruto's friends, Kiba, tells him he seems to have lost his way.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Kiba:</span>
+                    <span class="dialogue-text">Boruto, did you forget where your locker is? That's not your locker.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">You seem awfully interested in other people's lockers. By any chance, do you know hers too?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Kiba:</span>
+                    <span class="dialogue-text">What are you talking about?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I was just kidding, but it seems like you do know. Tell me, how many love letters have you left on her locker?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Kiba:</span>
+                    <span class="dialogue-text">That's none of your business.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Yeah, yeah. Whatever.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+They go to their class laughing and talking.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Kiba:</span>
+                    <span class="dialogue-text">You seem to have changed a bit, Boruto.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I don't know. Well, if you asked me who changes quickly—your girlfriend or my personality—I'd say the answer is women.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Kiba:</span>
+                    <span class="dialogue-text">It's hard to believe you're the same person.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I don't believe it myself sometimes. That's why I always look in the mirror, but I get disappointed by the face staring back.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Kiba:</span>
+                    <span class="dialogue-text">Maybe try to be more productive.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Am I not usually productive?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Kiba:</span>
+                    <span class="dialogue-text">How would I know after you changed so much?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Maybe do some research. Oh, what am I even saying? You don't have enough time to talk to me since you're always checking on Ino.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Kiba:</span>
+                    <span class="dialogue-text">Don't say that loudly, you dummy.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">[Shouting loudly] Everyone! Kiba loves Ino with all his heart! Listen, everyone! Kiba has sworn to God that if he ever marries, it will only be Ino. No one else. He can die for her!</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Kiba:</span>
+                    <span class="dialogue-text">[Shouting] Just shut up! You're embarrassing me!</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Why? I did your job. You should thank me.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Kiba:</span>
+                    <span class="dialogue-text">What happened to you, Boruto? How did you dare to put your hands inside a lion's mouth?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Lion? We're not in a zoo.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Someone from behind asks: "Who is creating such a mess?" Naruto looks back to see a large boy. His name is Sai. He says: "So who is daring to die for Ino?"
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Kiba, of course.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Kiba:</span>
+                    <span class="dialogue-text">Naruto, you murderer!</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sai:</span>
+                    <span class="dialogue-text">So Kiba, you dared to mess with my girl in front of the whole class. I have to say, you do have guts.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">What do you mean by "your girl"? Are you her father?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">If you're her father, can we get your permission for Kiba and Ino to marry? After all, he's a bit scared of something. It would look good if an adult would talk.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+They all start laughing. Shikamaru from the back says: "Boruto, I don't understand if you're brave or an idiot." Sai responds that he's probably the dumbest being alive.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">How so? Making fun of a classmate is not an act of bravery. It's something we all do.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Sai tries to punch Naruto, but he dodges. Naruto asks why he would go violent suddenly without even explaining the terms. Sai throws another punch, and this time it lands. Naruto gets hit but doesn't move. He stands without showing a single hint of pain.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Well, well. It's not like she's your girlfriend. So why bother fighting us without just asking her out?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sai:</span>
+                    <span class="dialogue-text">I did ask her, but she always rejects me.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">So why bother even fighting?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sai:</span>
+                    <span class="dialogue-text">Do you know who you're talking to?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">As much as I know, your name is Sai, right?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sai:</span>
+                    <span class="dialogue-text">I didn't mean that. Anyway, I've had enough with you.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+He starts punching Naruto until he bleeds. Naruto manages to punch the wall, creating a large crack and drawing blood. He grabs Sai by the collar.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">If you don't clean it now, the next punch will land on your face. Would you like that?</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Sai is terrified by the punch and its power. Naruto is definitely way above Sai's league. Sai cleans the blood. After a few minutes, the teacher arrives. Everyone stands up. The teacher says that a new student will join the class. Naruto stands and comes to the front. The teacher announces he is Naruto, the older brother of Boruto, and they are identical twins.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Teacher, was that part necessary? I was hoping for a fight. It's been quite a while since I've had a good one. I can sense strong fighters among my classmates. Everyone, if you want to fight me, I'd love to take on your challenge. Just remember that I'm not afraid of losing. I hope we can all get along as good friends.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Sakura observes that he's the complete opposite of Boruto. Hinata mentions she didn't know Boruto had an older brother. Sakura comments that being an older brother by just seconds doesn't really count, and she already senses a fool inside him. Naruto sits at his desk and talks with classmates while class continues. When lunch break starts, Sakura approaches him.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Hey Naruto. It seems like you're quite identical to your brother.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Are you Boruto's friend or something?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">No, I'm just a fellow classmate.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I guess.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">I wonder if you're the same idiot as your brother.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Trust me, I'm way dumber than you can think.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Well, I do hope if you're any better than your brother, then I might get along with you.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Ha ha, I wish I never get along with you.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">And why so?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">It's cause you're one of those types of girls. You're annoying as hell, and the most important thing is that you're beautiful.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">I don't know if I should feel insulted or complimented. How is me being pretty your problem?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Look here, you little annoying beauty. If a cute girl like you keeps staring at me all the time, I will die of diabetes. On top of that, I'm awkward around girls.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">You are funny.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Maybe I'm just being mean and you're taking me positively.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Are you trying to confuse me?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Why not question yourself?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">I think you're cute.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">My brother is cuter than me.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Why even talk about that weirdo?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Because that weirdo is my twin. We share the same body and genes. Maybe the same thoughts and habits. The difference is only in our mentality. I decided to go all out, while he decided to protect his privacy. To be honest, he's smarter than me.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">But it's only us who are talking. Why add him?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Because I'm the big brother. I have the responsibilities.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">You're probably only one or two seconds older.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Who cares about that? Just let me enjoy my lunch.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Why are you avoiding me?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Maybe you're too small for me to notice.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">You sure talk too much.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">What a coincidence. My brother said the same thing to me yesterday. Maybe you two can be a perfect couple.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Sakura gets irritated and leaves. Naruto leaves too. Then he meets a person named Sauskey who asks him to join his gang. Naruto refuses, partly because of Sai. Later, Naruto returns home and talks extensively with Boruto about his day. Boruto had just returned from another city where he had a one-month trial at a company. He didn't pass, but he did well enough to receive a reference card to apply for a job after graduation.
+            </div>
+        </div>
+
+        <div class="scene-break">✦ ✦ ✦</div>
+
+        <!-- CHAPTER 2 -->
+        <div class="chapter" id="ch2">
+            <h2 class="chapter-title">Chapter 2: People With Him and Without Him</h2>
+
+            <div class="narration">
+The next day they go to school. The whole school is surprised to see that they are actually twins. Naruto attends classes as usual. Today, he observes a girl named Hinata sitting alone while eating. As Naruto is at school, Boruto's popularity increases noticeably. Naruto meets Sakura again and she approaches him with a question.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Hey Naruto, how are you doing?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">You're having a misunderstanding. I'm Boruto.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Stop acting. I know how Boruto acts.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">So you observe him?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Stop adding him to the topic.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I forgot the name of that girl who always sits alone. Can you tell me a good backstory for her?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Backstory? Well, her name is Hinata. She's been at this school for a long time. But nobody likes her.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Why so?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Apparently, her father was a serial killer. He killed his own wives.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">How many did he have?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Two.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">That's slightly less than I thought. Is he alive?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">He was given a death sentence by the court.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I guess. I didn't know she had such a dark backstory. So why doesn't she have any friends?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Who would want to be her friend? There's no guarantee what she might do to you.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">What's the probability of being killed by a deer?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">What kind of question is that?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">It's very unlikely to die from a deer but never zero. The same goes for you. What's the possibility that you will kill me? It's more than 25 percent because we're alone talking. There's no telling when you might grab a knife and kill me.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Are you dumb? Why would I try to kill you?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">The answer is in the question.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+He leaves. The next day, Sauskey comes again and asks Naruto to join the gang, but he refuses again. Later, Naruto purposely sits near Hinata and tries to talk to her. At lunch, he purposely sits next to her. The whole gang comes to beat Naruto, but he beats them instead. He is injured and admitted to a hospital, where Sakura visits him.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Look who came today. My daily dose of diabetes.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">I brought you some cake.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">White poison too? You're wearing a damn red dress.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">What's wrong with me wearing a red dress?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">You're a clear red flag.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">And you're a white one.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+He talks with her until Boruto arrives. Naruto later talks with Hinata and makes her a good friend. He tells her that his father was a criminal too, and that he doesn't judge people for their family's past. People have the right to choose their own path. 
+
+Naruto, Sakura, Boruto, Kiba, Shikamaru, and Hinata all get along quite well. However, the next day, Naruto decides to skip school and sleep. Boruto goes to school alone and tries to greet everyone, but only Hinata pays him attention. When he asks Hinata why, she explains that everyone treats them well because Naruto is always with them, but when they're alone, people ignore them. Kiba and Shikamaru are the exceptions. 
+
+The problem is with Sakura. She started being friendly to Boruto but remains rude to Hinata. When Hinata tries to address this, Sakura insults her for being a killer's daughter. Boruto tries to explain that their father was also a criminal, but they're good people. Shikamaru tries to explain that family reputation doesn't matter, but Sakura doesn't listen. She understands something but isn't the type to admit fault or apologize. The next day when Naruto returns to school, everyone is happy to see him.
+            </div>
+        </div>
+
+        <div class="scene-break">✦ ✦ ✦</div>
+
+        <!-- CHAPTER 3 -->
+        <div class="chapter" id="ch3">
+            <h2 class="chapter-title">Chapter 3: Turning Evil Into Good</h2>
+
+            <div class="narration">
+The next day, Naruto meets Sauskey at school. Boruto is scared of him and hides behind his brother's back. Naruto doesn't like Sauskey, but he decides to act like a friend.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Hey Sauskey. How are you doing?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">Who are you?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Don't you remember? I'm Naruto, Boruto's twin. Can't you see we have the same face and eyes?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">I never paid any attention to that brat.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I know. He's a scaredy cat, but we can't do anything about it. He's my brother and your friend. You have to take care of him.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Everyone is shocked. Sauskey grabs Naruto by his collar.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">Who is whose friend?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">We're all each other's friends. Aren't we?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">I don't need friends. I don't need family. I don't need anyone.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Sauskey had problems with his family. He was always afraid of his parents, but he realized that the world is no place for weak people who cry. They must stand for themselves. So Sauskey decided he needs no one and only believes in himself.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">You sound like an awfully emotional kid.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">What did you say?</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Sauskey tries to hit Naruto, but he dodges.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I said we are friends. There's no need to be violent.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">Friends? We will never be friends.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+They start fighting while Naruto speaks.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">But don't you feel alone without friends?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">I'm used to loneliness.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Don't you need family to feel good?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">No, I don't.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">What about those days when you return home scared and hurt, but your family is the only place where you can go or who can care for you?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">Those things never happened to me.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Sauskey remembers times when he returned home beaten up, but his mother tried to care for him. He thought they were using him, so he went to his room and locked the door.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">I don't have anyone who cares for me.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">What about your friends?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">All of them wish I were dead.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">So you have no friends?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">Right, I have no friends. I don't need friends to live. I can live without them. Now come at me seriously.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">What about times when you're with your friends, laughing and enjoying life like there are no problems?</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Sauskey remembers his past friends.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">What is life like without those things? You want to live without them, but can you really?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">Just shut up. You're confusing me. How am I supposed to enjoy my moments if all my friends betrayed me?</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Sauskey remembers being blamed for the death of his friend's dog. He kept saying he didn't do it, but his friends all blamed him and used him.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">You're lying.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">I'm not lying.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I'm not talking about me. You're lying to yourself. Stop that and look within yourself. Can you really live without the little happiness in life?</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Sauskey thinks. He realizes he does want those things. But he can't unsee the mess he created today. He leaves the class. Sakura tries to stop him, but Naruto doesn't let her.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">He will return. Not today, but maybe someday.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Are you sure?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I'm one hundred percent sure he will change. Maybe not much, but he will surely change a bit.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">But I don't think he can change after hearing so much.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Sometimes a word is enough to change a whole person.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">You're way beyond my understanding.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Wanna go on a date?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Wait! Really? Sure?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Brother?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">This is the easiest way to keep her mouth shut.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+The next day, Sauskey goes to school. No one has the guts to talk to him. But Naruto comes from behind and holds his shoulder.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Good morning, Sauskey.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">Good morning. How are you doing, you idiot?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">The same as always.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+They got along, and everyone was shocked to see such a change in heart.
+            </div>
+        </div>
+
+        <div class="scene-break">✦ ✦ ✦</div>
+
+        <!-- CHAPTER 4 -->
+        <div class="chapter" id="ch4">
+            <h2 class="chapter-title">Chapter 4: New Love</h2>
+
+            <div class="narration">
+The next day, Naruto comes to school. Boruto goes to school every day quickly, before Naruto even wakes up. Everyone greets them.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Good morning, everyone.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">All:</span>
+                    <span class="dialogue-text">Good morning.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">Good morning, you idiot.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+The teacher greets Naruto sarcastically, saying he's the legend who created a mess not once but twice in a month. Naruto apologizes. The teacher asks why he was late. Naruto says it was heavy traffic. The teacher responds that it's not her fault.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Did I blame you?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">He said it.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Shikamaru:</span>
+                    <span class="dialogue-text">He is brave.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">I think he's an idiot.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">I think he's right.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Teacher:</span>
+                    <span class="dialogue-text">What do you think of yourself?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Is this an interview?</span>
+                </div>
+            </div>
+
+            <div class="narration">
+The teacher stays quiet, then tells Naruto not to speak like a friend and that he should respect her. Naruto responds that if she keeps that attitude, no one will respect her. The teacher gets angry and tells him to go to the principal's office immediately. He complies but then the teacher tells him to forget it and return to his seat. During lunch break, Sakura asks what he was thinking when the teacher said those things.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I said what I was thinking.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">You were amazing talking back to the teacher like that.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I wouldn't advise you guys to talk to the teacher like that.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">Then why did you talk to him like that?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Well, I did say the truth. The teacher needs to know that sometimes students get late, and they should speak with manners. If someone begs for respect, they're nothing more than a poor beggar, not a teacher.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">You're harsh.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">What a coincidence. Sakura said the same thing to me. Maybe you two can be a good pair.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Wait, aren't we dating?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">No, we're not. We just went out for a day. One date doesn't mean we're in a relationship.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">You sure talk a lot.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">I guess he does.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Naruto, can I talk to you in private?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Sure.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+They go outside.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">So what did you want to talk about?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">I just wanted your number and email.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Well, my number is *********** and my email is **********gmail.com. But why do you need them?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">It's just... whenever I see your smiling face, my heart can't stop pounding.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Really?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Really.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Oh! But Hinata, I'm not a doctor. I can't help you.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Naruto, is there someone you like?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I like? I like... I don't know. I like everything.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">I wanted to know if there's someone you love?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I know. I love everyone.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">I see.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">What do you see?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Nothing. I was thinking...</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">What?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">I was thinking if you love me too.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">You must be kidding. I was too at first, but I don't like things to be this way. I get serious while talking, and then I can't speak any jokes or anything. So please, Hinata, don't talk like that to me.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Oh! Sorry.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">There's nothing to be sorry about. So let's get going.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Naruto, can you please forget everything I said to you?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">I can, but I need something in exchange.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+<span class="thought">Hinata thinks: "He must have feelings for someone. Maybe it's for Sakura."</span>
+
+Naruto then gives her a clean kiss.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Can you forget what I said too? I love to joke while talking, and what I said previously was a joke. But I do get serious when talking.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">What!</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">Hinata, I think you talk too much when it's not necessary. I think we would make a good pair.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">I think that might be true.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Naruto:</span>
+                    <span class="dialogue-text">It is true.</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="scene-break">✦ ✦ ✦</div>
+
+        <!-- CHAPTER 5 -->
+        <div class="chapter" id="ch5">
+            <h2 class="chapter-title">Chapter 5: Missing</h2>
+
+            <div class="narration">
+The next day, as usual, Boruto left the house. After a few minutes, Naruto woke up. Boruto was waiting at school for Naruto. Hinata came to him.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Where is Naruto?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Hey, Hinata. Naruto? He may be coming any moment now.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">To think he's always late.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">He's still right almost every time.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Not every time. Is he?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">I don't doubt it.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Every human makes mistakes and wrong decisions. He must have made some in his life.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Maybe.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">It's not maybe. I'm sure of it. He's definitely made some mistakes.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Why are you telling me this?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">It's because you're always depressed about wrong things you've done. But think, were any of them really your fault?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">No.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">You haven't done anything wrong in your life. Maybe many mistakes, but you can overcome them. Can't you?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">I will try my best.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">That's the spirit.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+The teacher arrives. Naruto didn't come to school. Everyone thought he was asleep because he did it once before, but Hinata was worried. She decided to call Naruto, but he didn't pick up. She tried to message him, but he was inactive.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Boruto, Naruto isn't picking up my call.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">That's quite unusual. Maybe he put his phone on silent. He often does that. But for him not to pick up your call at this time is very unusual. He always keeps his phone with him.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">He wasn't even active.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">That's impossible. My brother can't live a day without internet. He must be in trouble.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Let's go see him.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">I was just kidding. There's no way he's in trouble. Maybe he broke his phone or something.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Boruto! This is not the time to joke around.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">I'm sorry. But I promise you there's nothing to worry about. He was just saying yesterday that his phone is broken. He needs to buy a new one.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Is that so?</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Sakura comes by.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Look who's worried.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">I'm his girlfriend.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Really? Then I'm his wife.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Sakura, don't argue with me.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Why shouldn't I? You never even went out with him.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Like you did.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">I at least got myself one date, but you never even got a single one. Maybe you're unlucky.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Can you two stop fighting?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Boruto, I'm coming with you after school ends.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">I'm coming too.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Wait, what?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">Naruto is my friend. It's only natural for me to meet him.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">If that's the case, I'll go with you too.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">I don't have a problem with that. But do you, Boruto?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">It's quite unusual for you to talk to me kindly. I guess you guys can come.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+As planned, they all visit Naruto's house after school ends.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Mom, I'm home.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Mother:</span>
+                    <span class="dialogue-text">Boruto, welcome. Where is Naruto?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Isn't he home?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Mother:</span>
+                    <span class="dialogue-text">But he got ready and went to school this morning.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">But he didn't come to school.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Mother:</span>
+                    <span class="dialogue-text">Then he must have gone somewhere to play. He used to do that when he was younger. After the school bell rang, he wouldn't try to get inside. He always ran away to play with his friends.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">He sure had a lot of friends.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Mother:</span>
+                    <span class="dialogue-text">But look at you. You brought a lot of friends home. I guess Naruto was right. You've grown up a lot.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">He said that?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Mother:</span>
+                    <span class="dialogue-text">He said that before leaving.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">I guess. Guys, you can come upstairs with me.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+They all go upstairs. Sauskey wants to leave, but Sakura points out that Boruto's mother was happy seeing Boruto has friends and is following his brother's path. Sauskey didn't want to disappoint her. Hinata comments that Boruto is cute for having the same face as his brother. Boruto brings out an old album.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">This is our album. Every photo we took is in it.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">This picture was taken when we were just born. This is from when we went to the zoo. In this photo, the crying one is Naruto.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Really?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">You can tell it's Naruto because of the scar mark on his neck.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Does he have such a scar? I want to see it.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">I can show you.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Boruto brings up his phone and shows a really cool photo of Naruto working out. Naruto is shirtless, flexing his muscles. His scar from his chest to his neck is clearly visible.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">I think I'll pass out seeing this photo.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">How can a person be so handsome?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">If you cook them.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Your jokes are horrible.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">But Boruto, don't ever give up. Keep trying harder.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">I will.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+They go through many photos. Sauskey asks why there are no photos of them with their father.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">The thing is, our father was an alcoholic. He was always drunk and used to hurt our mother a lot. During childhood, Naruto used to cry a lot because he was afraid of Dad. He always tried to run away from him, even if I or Mom was in danger. But as time passed, he became braver and managed to do something I never did. He stood in front of Dad and took all the hits. He never ran away again. He never cried again. He used to say that this pain is temporary, but the bonds he will gain from protecting his family are eternal.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Sounds like a hero.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">He is indeed a hero.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">I'm going to have a hard time believing he used to be a coward.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">So what happened to your father?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Not long after, our father almost killed our mother when Naruto was outside. As soon as he came home, things changed.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">Naruto beat the hell out of your father?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">No, he tried his best to protect Mom and took all the hits.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">That's why he's strong.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">He wasn't stronger than Dad back then. But he didn't give up. He took hits from Dad and then hit back. He fought until Dad got exhausted, and then he used a chair to hit Dad on the head.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Your dad died from that?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">No, he had to go to jail. A few days after, he died from liver problems.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">I'm glad to hear that.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">It must be sad that your father never took good care of you.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Why did your mother even marry that bastard?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Actually, our father wasn't like this at first. He was different, but something changed him.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">And when was that?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Around when I was 3-4 years old. I still don't remember it. Mother and Naruto seem to remember that long ago thing, but I don't.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Maybe something bad happened.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">What's up with the PC?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">That's Naruto's.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">If it's his, then check what's inside.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Let's do it.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">I'm in.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">I guess then.</span>
+                </div>
+            </div>
+
+            <div class="narration">
+Boruto opens the PC. He knows the password. They see some books in PDF format.
+            </div>
+
+            <div class="dialogue-section">
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">How to Take Care of Your Younger Brother?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">Seems like he treats you like a kid.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">I guess I'm quite dumb. He needs to take care of me.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">How to Proceed a Relationship Towards Marriage. Sounds like he downloaded this book for me.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">How to Train Like a Fighter. Sounds like him.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Seems like enough PDFs.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">There are some photos.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">You shouldn't go through personal photos.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">Click. What are these photos?</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Seems like all of them are screenshots of something.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">Naruto loves to play games or note down the names of new songs. That's why he has so many photos.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">This photo of a boy hugging a girl is cute.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">He also has some pictures like that. He said those photos look cute.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Hinata:</span>
+                    <span class="dialogue-text">Seems like he has good taste.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sakura:</span>
+                    <span class="dialogue-text">I completely disagree.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Sauskey:</span>
+                    <span class="dialogue-text">Me too.</span>
+                </div>
+
+                <div class="dialogue">
+                    <span class="speaker">Boruto:</span>
+                    <span class="dialogue-text">I wonder why he's late?</span>
+                </div>
+            </div>
+
+            <div class="scene-break">✦ ✦ ✦</div>
+
+            <div class="narration">
+A whole day passed since Naruto didn't return. Boruto was worried. He and everyone tried to call him. Everyone was concerned. They then went to the police to make a report. One day, two days, then a whole week passed, but Naruto was found nowhere.
+            </div>
+        </div>
+
+        <div class="scene-break" style="margin-top: 60px; font-size: 1.2em;">✦ ✦ ✦</div>
+        
+        <div style="text-align: center; margin-top: 60px; padding-top: 30px; border-top: 1px solid rgba(255, 182, 93, 0.3); color: #a8a8b8; font-size: 0.95em;">
+            <p><em>To be continued...</em></p>
+        </div>
+    </div>
+</body>
+</html>
